@@ -54,7 +54,6 @@ slurpfile
 startswith
 striptags
 supertrait
-swellaby
 taiki
 targetplatformdash
 telem
@@ -71,3 +70,4 @@ vadimcn
 vjsfhwgft
 zcfzfwzzqfrljwzlrfnpqdbhtmscgvjw
 zizmor
+zizmor's
