@@ -534,44 +534,30 @@ impl Parts for Solution {
 #[cfg(test)]
 mod tests {
     mod part_1 {
-        use advent_of_code_2022::shared::Parts as _;
-        use advent_of_code_2022::shared::solution::read_file;
-        use pretty_assertions::assert_eq;
-
-        use crate::{DAY, Solution};
+        use advent_of_code_2022::{test_example_part_1, test_part_1};
 
         #[test]
         fn outcome() {
-            assert_eq!(
-                67390_usize,
-                (Solution {}).part_1(&read_file("inputs", &DAY))
-            );
+            test_part_1!(67390_usize);
         }
 
         #[test]
         fn example() {
-            assert_eq!(6032, (Solution {}).part_1(&read_file("examples", &DAY)));
+            test_example_part_1!(6032);
         }
     }
 
     mod part_2 {
-        use advent_of_code_2022::shared::Parts as _;
-        use advent_of_code_2022::shared::solution::read_file;
-        use pretty_assertions::assert_eq;
-
-        use crate::{DAY, Solution};
+        use advent_of_code_2022::{test_example_part_2, test_part_2};
 
         #[test]
         fn outcome() {
-            assert_eq!(
-                95291_usize,
-                (Solution {}).part_2(&read_file("inputs", &DAY))
-            );
+            test_part_2!(95291_usize);
         }
 
         #[test]
         fn example() {
-            assert_eq!(5031, (Solution {}).part_2(&read_file("examples", &DAY)));
+            test_example_part_2!(5031);
         }
     }
 }

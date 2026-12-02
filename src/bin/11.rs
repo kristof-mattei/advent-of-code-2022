@@ -157,50 +157,32 @@ impl Parts for Solution {
 #[cfg(test)]
 mod tests {
     mod part_1 {
-        use advent_of_code_2022::shared::solution::read_file;
-        use advent_of_code_2022::shared::{PartSolution, Parts as _};
-        use pretty_assertions::assert_eq;
-
-        use crate::{DAY, Solution};
+        use advent_of_code_2022::shared::PartSolution;
+        use advent_of_code_2022::{test_example_part_1, test_part_1};
 
         #[test]
         fn outcome() {
-            assert_eq!(
-                PartSolution::USize(118_674),
-                (Solution {}).part_1(&read_file("inputs", &DAY))
-            );
+            test_part_1!(PartSolution::USize(118_674));
         }
 
         #[test]
         fn example() {
-            assert_eq!(
-                PartSolution::USize(10605),
-                (Solution {}).part_1(&read_file("examples", &DAY))
-            );
+            test_example_part_1!(PartSolution::USize(10605));
         }
     }
 
     mod part_2 {
-        use advent_of_code_2022::shared::solution::read_file;
-        use advent_of_code_2022::shared::{PartSolution, Parts as _};
-        use pretty_assertions::assert_eq;
-
-        use crate::{DAY, Solution};
+        use advent_of_code_2022::shared::PartSolution;
+        use advent_of_code_2022::{test_example_part_2, test_part_2};
 
         #[test]
         fn outcome() {
-            assert_eq!(
-                PartSolution::USize(32_333_418_600),
-                (Solution {}).part_2(&read_file("inputs", &DAY))
-            );
+            test_part_2!(PartSolution::USize(32_333_418_600));
         }
 
         #[test]
         fn example() {
-            assert_eq!(
-                PartSolution::USize(2_713_310_158),
-                (Solution {}).part_2(&read_file("examples", &DAY))
-            );
+            test_example_part_2!(PartSolution::USize(2_713_310_158));
         }
     }
 }

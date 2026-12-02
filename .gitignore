@@ -11,3 +11,5 @@ profiling/
 /profile.json
 
 .env
+
+/data/inputs
