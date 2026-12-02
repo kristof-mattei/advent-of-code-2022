@@ -199,23 +199,21 @@ impl Parts for Solution {
 #[cfg(test)]
 mod tests {
     mod part_1 {
-        use advent_of_code_2022::shared::solution::read_file;
-        use advent_of_code_2022::shared::{PartSolution, Parts as _};
+        use advent_of_code_2022::shared::PartSolution;
+        use advent_of_code_2022::shared::solution::read_file_examples;
+        use advent_of_code_2022::test_part_1;
         use pretty_assertions::assert_eq;
 
-        use crate::{DAY, Solution, find_impossible_spots_on_line, parse_lines};
+        use crate::{DAY, find_impossible_spots_on_line, parse_lines};
 
         #[test]
         fn outcome() {
-            assert_eq!(
-                PartSolution::USize(4_883_971),
-                (Solution {}).part_1(&read_file("inputs", &DAY))
-            );
+            test_part_1!(PartSolution::USize(4_883_971));
         }
 
         #[test]
         fn example() {
-            let parsed = parse_lines(&read_file("examples", &DAY));
+            let parsed = parse_lines(&read_file_examples(&DAY));
 
             assert_eq!(
                 PartSolution::USize(26),
@@ -225,23 +223,21 @@ mod tests {
     }
 
     mod part_2 {
-        use advent_of_code_2022::shared::solution::read_file;
-        use advent_of_code_2022::shared::{PartSolution, Parts as _};
+        use advent_of_code_2022::shared::PartSolution;
+        use advent_of_code_2022::shared::solution::read_file_examples;
+        use advent_of_code_2022::test_part_2;
         use pretty_assertions::assert_eq;
 
-        use crate::{DAY, Solution, find_only_possible_spot, parse_lines};
+        use crate::{DAY, find_only_possible_spot, parse_lines};
 
         #[test]
         fn outcome() {
-            assert_eq!(
-                PartSolution::USize(12_691_026_767_556),
-                (Solution {}).part_2(&read_file("inputs", &DAY))
-            );
+            test_part_2!(PartSolution::USize(12_691_026_767_556));
         }
 
         #[test]
         fn example() {
-            let parsed = parse_lines(&read_file("examples", &DAY));
+            let parsed = parse_lines(&read_file_examples(&DAY));
 
             assert_eq!(
                 PartSolution::USize(56_000_011),

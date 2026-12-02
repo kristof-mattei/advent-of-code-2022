@@ -14,31 +14,38 @@ fn read_file_base(filepath: impl AsRef<Path>) -> String {
     })
 }
 
-/// Helper function that reads a text file to a string.
-/// # Panics
-///
-/// if the file does not exist or cannot be read.
-#[must_use]
-pub fn read_file(folder: &str, day: &Day) -> String {
+fn read_data_file(folder: &str, file_name: &str) -> String {
     let cwd = env::current_dir().unwrap();
-    let filepath = cwd.join("data").join(folder).join(format!("{}.txt", day));
+    let filepath = cwd.join("data").join(folder).join(file_name);
 
     read_file_base(filepath)
 }
 
-/// Helper function that reads a text file to string, appending a part suffix. E.g. like `01-2.txt`.
+/// Reads `data/inputs/<day>.txt` to a string.
 /// # Panics
 ///
 /// if the file does not exist or cannot be read.
 #[must_use]
-pub fn read_file_part(folder: &str, day: &Day, part: u8) -> String {
-    let cwd = env::current_dir().unwrap();
-    let filepath = cwd
-        .join("data")
-        .join(folder)
-        .join(format!("{}-{}.txt", day, part));
+pub fn read_file_inputs(day: &Day) -> String {
+    read_data_file("inputs", &format!("{}.txt", day))
+}
 
-    read_file_base(filepath)
+/// Reads `data/examples/<day>.txt` to a string.
+/// # Panics
+///
+/// if the file does not exist or cannot be read.
+#[must_use]
+pub fn read_file_examples(day: &Day) -> String {
+    read_data_file("examples", &format!("{}.txt", day))
+}
+
+/// Reads `data/examples/<day>-<part>.txt` to a string, e.g. `01-2.txt`.
+/// # Panics
+///
+/// if the file does not exist or cannot be read.
+#[must_use]
+pub fn read_file_examples_part(day: &Day, part: u8) -> String {
+    read_data_file("examples", &format!("{}-{}.txt", day, part))
 }
 
 #[macro_export]
@@ -67,7 +74,7 @@ macro_rules! solution {
 
         fn main() {
             // use advent_of_code_2022::template::runner::*;
-            let input = $crate::shared::solution::read_file("inputs", &DAY);
+            let input = $crate::shared::solution::read_file_inputs(&DAY);
 
             let part_1_expected_solution: PartSolution = PartSolution::from($solution_1);
 

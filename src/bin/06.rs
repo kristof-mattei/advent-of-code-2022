@@ -46,18 +46,15 @@ impl Parts for Solution {
 #[cfg(test)]
 mod tests {
     mod part_1 {
-        use advent_of_code_2022::shared::solution::read_file;
-        use advent_of_code_2022::shared::{PartSolution, Parts as _};
+        use advent_of_code_2022::shared::PartSolution;
+        use advent_of_code_2022::test_part_1;
         use pretty_assertions::assert_eq;
 
-        use crate::{DAY, Solution, find_start_of};
+        use crate::find_start_of;
 
         #[test]
         fn outcome() {
-            assert_eq!(
-                PartSolution::USize(1804),
-                (Solution {}).part_1(&read_file("inputs", &DAY))
-            );
+            test_part_1!(PartSolution::USize(1804));
         }
 
         #[test]
@@ -92,18 +89,15 @@ mod tests {
     }
 
     mod part_2 {
-        use advent_of_code_2022::shared::solution::read_file;
-        use advent_of_code_2022::shared::{PartSolution, Parts as _};
+        use advent_of_code_2022::shared::PartSolution;
+        use advent_of_code_2022::test_part_2;
         use pretty_assertions::assert_eq;
 
-        use crate::{DAY, Solution, find_start_of};
+        use crate::find_start_of;
 
         #[test]
         fn outcome() {
-            assert_eq!(
-                PartSolution::USize(2508),
-                (Solution {}).part_2(&read_file("inputs", &DAY))
-            );
+            test_part_2!(PartSolution::USize(2508));
         }
 
         #[test]
