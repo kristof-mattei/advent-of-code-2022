@@ -1,7 +1,7 @@
-use advent_of_code_2022::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 use hashbrown::HashMap;
 
-advent_of_code_2022::solution!(1688, 410_400);
+advent_of_code::solution!(1688, 410_400);
 
 #[derive(Hash, PartialEq, Eq, Copy, Clone)]
 struct RowColumn {
@@ -240,8 +240,7 @@ impl Parts for Solution {
 #[cfg(test)]
 mod tests {
     mod part_1 {
-        use advent_of_code_2022::shared::PartSolution;
-        use advent_of_code_2022::{test_example_part_1, test_part_1};
+        use advent_of_code::{PartSolution, test_example_part_1, test_part_1};
 
         #[test]
         fn outcome() {
@@ -255,8 +254,7 @@ mod tests {
     }
 
     mod part_2 {
-        use advent_of_code_2022::shared::{PartSolution, Parts as _};
-        use advent_of_code_2022::{test_example_part_2, test_part_2};
+        use advent_of_code::{PartSolution, Parts as _, test_example_part_2, test_part_2};
         use pretty_assertions::assert_eq;
 
         use crate::Solution;

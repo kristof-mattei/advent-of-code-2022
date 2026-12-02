@@ -1,6 +1,6 @@
-use advent_of_code_2022::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 
-advent_of_code_2022::solution!(1804, 2508);
+advent_of_code::solution!(1804, 2508);
 
 fn find_start_of<const C: usize>(line: &str) -> usize {
     let mut start = 0;
@@ -46,8 +46,7 @@ impl Parts for Solution {
 #[cfg(test)]
 mod tests {
     mod part_1 {
-        use advent_of_code_2022::shared::PartSolution;
-        use advent_of_code_2022::test_part_1;
+        use advent_of_code::{PartSolution, test_part_1};
         use pretty_assertions::assert_eq;
 
         use crate::find_start_of;
@@ -89,8 +88,7 @@ mod tests {
     }
 
     mod part_2 {
-        use advent_of_code_2022::shared::PartSolution;
-        use advent_of_code_2022::test_part_2;
+        use advent_of_code::{PartSolution, test_part_2};
         use pretty_assertions::assert_eq;
 
         use crate::find_start_of;

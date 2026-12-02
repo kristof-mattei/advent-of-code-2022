@@ -2,9 +2,9 @@ use std::collections::BTreeMap;
 use std::collections::btree_map::Entry::{Occupied, Vacant};
 use std::io::{Write as _, stdout};
 
-use advent_of_code_2022::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 
-advent_of_code_2022::solution!(979, 29_044);
+advent_of_code::solution!(979, 29_044);
 
 struct Step {
     row_index: usize,
@@ -410,8 +410,7 @@ impl Parts for Solution {
 #[cfg(test)]
 mod tests {
     mod part_1 {
-        use advent_of_code_2022::shared::PartSolution;
-        use advent_of_code_2022::{test_example_part_1, test_part_1};
+        use advent_of_code::{PartSolution, test_example_part_1, test_part_1};
 
         #[test]
         fn outcome() {
@@ -425,8 +424,7 @@ mod tests {
     }
 
     mod part_2 {
-        use advent_of_code_2022::shared::PartSolution;
-        use advent_of_code_2022::{test_example_part_2, test_part_2};
+        use advent_of_code::{PartSolution, test_example_part_2, test_part_2};
 
         #[test]
         fn outcome() {

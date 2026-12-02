@@ -1,6 +1,6 @@
-use advent_of_code_2022::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 
-advent_of_code_2022::solution!(1087_i64, 13_084_440_324_666_i64);
+advent_of_code::solution!(1087_i64, 13_084_440_324_666_i64);
 
 fn parse_input(input: &str) -> Vec<i64> {
     input
@@ -60,7 +60,7 @@ impl Parts for Solution {
 #[cfg(test)]
 mod tests {
     mod part_1 {
-        use advent_of_code_2022::{test_example_part_1, test_part_1};
+        use advent_of_code::{test_example_part_1, test_part_1};
 
         #[test]
         fn outcome() {
@@ -74,7 +74,7 @@ mod tests {
     }
 
     mod part_2 {
-        use advent_of_code_2022::{test_example_part_2, test_part_2};
+        use advent_of_code::{test_example_part_2, test_part_2};
 
         #[test]
         fn outcome() {

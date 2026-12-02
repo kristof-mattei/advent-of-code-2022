@@ -1,6 +1,6 @@
-use advent_of_code_2022::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 
-advent_of_code_2022::solution!();
+advent_of_code::solution!();
 
 impl Parts for Solution {
     fn part_1(&self, _input: &str) -> PartSolution {
@@ -15,8 +15,8 @@ impl Parts for Solution {
 #[cfg(test)]
 mod test {
     mod part_1 {
-        use advent_of_code_2022::shared::PartSolution;
-        use advent_of_code_2022::{test_example_part_1, test_part_1};
+        use advent_of_code::PartSolution;
+        use advent_of_code::{test_example_part_1, test_part_1};
 
         #[test]
         fn outcome() {
@@ -30,8 +30,8 @@ mod test {
     }
 
     mod part_2 {
-        use advent_of_code_2022::shared::PartSolution;
-        use advent_of_code_2022::{test_example_part_2, test_part_2};
+        use advent_of_code::PartSolution;
+        use advent_of_code::{test_example_part_2, test_part_2};
 
         #[test]
         fn outcome() {

@@ -3,9 +3,19 @@
 version = 4
 
 [[package]]
+name = "advent-of-code"
+version = "0.0.0-development"
+source = "git+https://github.com/kristof-mattei/advent-of-code#6b3e7aba2f2a6fe012a3886a97e205fac0636b27"
+dependencies = [
+ "hashbrown",
+ "pretty_assertions",
+]
+
+[[package]]
 name = "advent-of-code-2022"
 version = "0.0.0-development"
 dependencies = [
+ "advent-of-code",
  "enum-map",
  "hashbrown",
  "pretty_assertions",

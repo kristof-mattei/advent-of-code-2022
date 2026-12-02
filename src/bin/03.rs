@@ -1,7 +1,7 @@
-use advent_of_code_2022::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 use hashbrown::HashSet;
 
-advent_of_code_2022::solution!(8252, 2828);
+advent_of_code::solution!(8252, 2828);
 
 fn parse_lines(input: &str) -> Vec<(HashSet<char>, HashSet<char>)> {
     let mut result = Vec::new();
@@ -85,8 +85,7 @@ impl Parts for Solution {
 #[cfg(test)]
 mod tests {
     mod part_1 {
-        use advent_of_code_2022::shared::PartSolution;
-        use advent_of_code_2022::{test_example_part_1, test_part_1};
+        use advent_of_code::{PartSolution, test_example_part_1, test_part_1};
 
         #[test]
         fn outcome() {
@@ -100,8 +99,7 @@ mod tests {
     }
 
     mod part_2 {
-        use advent_of_code_2022::shared::PartSolution;
-        use advent_of_code_2022::{test_example_part_2, test_part_2};
+        use advent_of_code::{PartSolution, test_example_part_2, test_part_2};
 
         #[test]
         fn outcome() {
