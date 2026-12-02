@@ -4,7 +4,7 @@ use std::io::{Write as _, stdout};
 
 use advent_of_code_2022::shared::{PartSolution, Parts};
 
-advent_of_code_2022::solution!(5185, 23_751);
+advent_of_code_2022::solution!(979, 29_044);
 
 struct Step {
     row_index: usize,
