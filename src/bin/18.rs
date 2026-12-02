@@ -1,7 +1,7 @@
-use advent_of_code_2022::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 use hashbrown::HashSet;
 
-advent_of_code_2022::solution!(3662, 2060);
+advent_of_code::solution!(3662, 2060);
 
 #[derive(PartialEq, Eq, Hash, Clone)]
 struct Cube {
@@ -158,7 +158,7 @@ impl Parts for Solution {
 #[cfg(test)]
 mod tests {
     mod part_1 {
-        use advent_of_code_2022::{test_example_part_1, test_part_1};
+        use advent_of_code::{test_example_part_1, test_part_1};
 
         #[test]
         fn outcome() {
@@ -176,7 +176,7 @@ mod tests {
     }
 
     mod part_2 {
-        use advent_of_code_2022::{test_example_part_2, test_part_2};
+        use advent_of_code::{test_example_part_2, test_part_2};
 
         #[test]
         fn outcome() {

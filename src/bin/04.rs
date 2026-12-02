@@ -1,6 +1,6 @@
-use advent_of_code_2022::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 
-advent_of_code_2022::solution!(542, 900);
+advent_of_code::solution!(542, 900);
 
 fn parse_lines(input: &str) -> Vec<((u32, u32), (u32, u32))> {
     let mut result = Vec::new();
@@ -76,8 +76,7 @@ impl Parts for Solution {
 #[cfg(test)]
 mod tests {
     mod part_1 {
-        use advent_of_code_2022::shared::PartSolution;
-        use advent_of_code_2022::{test_example_part_1, test_part_1};
+        use advent_of_code::{PartSolution, test_example_part_1, test_part_1};
 
         #[test]
         fn outcome() {
@@ -91,8 +90,7 @@ mod tests {
     }
 
     mod part_2 {
-        use advent_of_code_2022::shared::PartSolution;
-        use advent_of_code_2022::{test_example_part_2, test_part_2};
+        use advent_of_code::{PartSolution, test_example_part_2, test_part_2};
 
         #[test]
         fn outcome() {

@@ -1,11 +1,11 @@
 use std::collections::BTreeSet;
 
-use advent_of_code_2022::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 use hashbrown::HashMap;
 use hashbrown::hash_map::Entry;
 use regex::{Captures, Regex};
 
-advent_of_code_2022::solution!(4_883_971, 12_691_026_767_556_usize);
+advent_of_code::solution!(4_883_971, 12_691_026_767_556_usize);
 
 #[derive(Debug)]
 struct Coordinate {
@@ -199,9 +199,8 @@ impl Parts for Solution {
 #[cfg(test)]
 mod tests {
     mod part_1 {
-        use advent_of_code_2022::shared::PartSolution;
-        use advent_of_code_2022::shared::solution::read_file_examples;
-        use advent_of_code_2022::test_part_1;
+        use advent_of_code::solution::read_file_examples;
+        use advent_of_code::{PartSolution, test_part_1};
         use pretty_assertions::assert_eq;
 
         use crate::{DAY, find_impossible_spots_on_line, parse_lines};
@@ -223,9 +222,8 @@ mod tests {
     }
 
     mod part_2 {
-        use advent_of_code_2022::shared::PartSolution;
-        use advent_of_code_2022::shared::solution::read_file_examples;
-        use advent_of_code_2022::test_part_2;
+        use advent_of_code::solution::read_file_examples;
+        use advent_of_code::{PartSolution, test_part_2};
         use pretty_assertions::assert_eq;
 
         use crate::{DAY, find_only_possible_spot, parse_lines};

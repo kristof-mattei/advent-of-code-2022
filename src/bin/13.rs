@@ -2,9 +2,9 @@ use std::cmp::Ordering;
 use std::fmt::Write as _;
 use std::slice;
 
-use advent_of_code_2022::shared::{PartSolution, Parts};
+use advent_of_code::{PartSolution, Parts};
 
-advent_of_code_2022::solution!(5185, 23_751);
+advent_of_code::solution!(5185, 23_751);
 
 #[derive(Clone, PartialEq, Eq)]
 enum Pair {
@@ -190,8 +190,7 @@ impl Parts for Solution {
 #[cfg(test)]
 mod tests {
     mod part_1 {
-        use advent_of_code_2022::shared::PartSolution;
-        use advent_of_code_2022::{test_example_part_1, test_part_1};
+        use advent_of_code::{PartSolution, test_example_part_1, test_part_1};
 
         #[test]
         fn outcome() {
@@ -205,8 +204,7 @@ mod tests {
     }
 
     mod part_2 {
-        use advent_of_code_2022::shared::PartSolution;
-        use advent_of_code_2022::{test_example_part_2, test_part_2};
+        use advent_of_code::{PartSolution, test_example_part_2, test_part_2};
 
         #[test]
         fn outcome() {
