@@ -12,12 +12,11 @@
     ],
     "dictionaries": ["project-words", "bash", "docker", "rust", "rust-crates"],
     "ignorePaths": [
-        "**/examples/*.txt",
-        "**/inputs/*.txt",
         ".git",
         "CHANGELOG.md",
         "Cargo.lock",
         "cspell.json",
+        "data/**",
         "pnpm-lock.yaml",
         "project-words.txt"
     ]
