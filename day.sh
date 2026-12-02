@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-DAY=$(printf %02d "$1")
+DAY=$(printf %02d "$((10#$1))")
 
 echo "$DAY"
 
