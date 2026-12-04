@@ -15,7 +15,7 @@ include = ["src/**", "/LICENSE", "/LICENSE-*"]
 default = []
 
 [dependencies]
-advent-of-code = { git = "https://github.com/kristof-mattei/advent-of-code", rev = "093578be2cc4973599abd29d460069f11720a21d" }
+advent-of-code = { git = "https://github.com/kristof-mattei/advent-of-code", rev = "c58b0f790579110e2e4289e17462a1ca8e16dcef" }
 enum-map = "=3.1.0"
 hashbrown = { version = "=0.17.2", default-features = false, features = [
     "default-hasher",
