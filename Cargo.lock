@@ -5,7 +5,7 @@ version = 4
 [[package]]
 name = "advent-of-code"
 version = "0.0.0-development"
-source = "git+https://github.com/kristof-mattei/advent-of-code?rev=a4fdc52ceba5819d7f9e799f07f3494e148a5746#a4fdc52ceba5819d7f9e799f07f3494e148a5746"
+source = "git+https://github.com/kristof-mattei/advent-of-code?rev=6f1cf4041c1277b0d0cfb0b7565f3693d169fa20#6f1cf4041c1277b0d0cfb0b7565f3693d169fa20"
 dependencies = [
  "hashbrown",
  "pretty_assertions",
