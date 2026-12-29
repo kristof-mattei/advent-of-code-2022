@@ -1,3 +1,4 @@
+use core::str::{self, FromStr};
 use std::collections::VecDeque;
 use std::sync::LazyLock;
 
@@ -16,10 +17,10 @@ enum Mineral {
     Geode,
 }
 
-impl TryFrom<&str> for Mineral {
-    type Error = &'static str;
+impl FromStr for Mineral {
+    type Err = &'static str;
 
-    fn try_from(value: &str) -> Result<Self, Self::Error> {
+    fn from_str(value: &str) -> Result<Self, Self::Err> {
         let mineral = match value {
             "ore" => Mineral::Ore,
             "clay" => Mineral::Clay,
@@ -85,7 +86,7 @@ fn parse_blueprint(line: &str) -> Blueprint {
                 .filter_map(|&i| {
                     robot.get(i).zip(robot.get(i + 1)).map(|(count, element)| {
                         (
-                            element.as_str().try_into().unwrap(),
+                            element.as_str().parse().unwrap(),
                             count.as_str().parse::<usize>().unwrap(),
                         )
                     })
@@ -97,7 +98,7 @@ fn parse_blueprint(line: &str) -> Blueprint {
                 });
 
             Robot {
-                builds: robot.get(1).unwrap().as_str().try_into().unwrap(),
+                builds: robot.get(1).unwrap().as_str().parse().unwrap(),
                 needs,
             }
         })
